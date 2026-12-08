@@ -1,10 +1,10 @@
-# 👋 Hi, I'm Rahina Nawab
+# 👋 Hi, I'm Rahina Nawab Ali
 
 ## 🚀 Software Quality Assurance Engineer | Automation Tester
 
 **Ensuring quality, reliability, and seamless user experiences through effective testing strategies.**
 
-I am a Software Quality Assurance Engineer with 3.5+ years of professional experience in delivering reliable, secure, and high-quality software solutions. I specialize in Manual Testing, Automation Testing, API Testing, Database Validation, and Quality Engineering for web, mobile, CRM, IoT, AI, and FinTech applications. I ensure product quality through comprehensive testing strategies, automation, defect management, and continuous collaboration with cross-functional teams in Agile/Scrum environments.
+I am a Software Quality Assurance Engineer with 4+ years of professional experience in delivering reliable, secure, and high-quality software solutions. I specialize in Manual Testing, Automation Testing, API Testing, Database Validation, and Quality Engineering for web, mobile, CRM, IoT, AI, and FinTech applications. I ensure product quality through comprehensive testing strategies, automation, defect management, and continuous collaboration with cross-functional teams in Agile/Scrum environments.
 
 My passion lies in building stable, user-friendly, and scalable products by combining **manual testing expertise with automation practices**.
 
@@ -55,7 +55,7 @@ Awarded a Scholarship – Ebrahim Ali Bhai Foundation
 ✅ Sanity Testing  
 ✅ Exploratory Testing  
 ✅ UI/UX Testing  
-✅ User Acceptance Testing (UAT)    
+✅ User Acceptance Testing (UAT)  
 ✅ End-to-End Testing  
 ✅ Cross Browser Testing  
 ✅ Mobile Application Testing  
@@ -77,7 +77,7 @@ Awarded a Scholarship – Ebrahim Ali Bhai Foundation
 🔹 TestNG  
 🔹 Maven  
 🔹 Page Object Model (POM)  
-🔹 Jenkins CI/CD   
+🔹 Jenkins CI/CD  
 🔹 GitHub Actions CI/CD  
 🔹 Automated UI Testing  
 🔹 Cross-Browser Automation  
@@ -91,16 +91,13 @@ I have developed automation frameworks and reusable test scripts to improve test
 
 ## API Testing
 
-Tools:
-
 - Postman
+- Swagger
 - REST API Testing
 - Request/Response Validation
 - API Workflow Testing
-- Swagger
 - Authentication Testing
 - Bearer Token Validation
-- Request & Response Validation
 - Status Code Validation
 - Environment Management
 
@@ -190,24 +187,24 @@ Mid-Level Software Quality Assurance Engineer
 
 Maze Digital
 
-October 2024 – Present
+October 2024 – November 2026
 
 Responsibilities
 
-- Execute Manual and Automation Testing for Web, Mobile, API, CRM, and IoT applications.
-- Develop automated UI tests using Selenium WebDriver, Playwright, Java, and Cucumber BDD.
-- Perform Functional, Regression, Smoke, Sanity, System, Usability, End-to-End, and UAT testing.
-- Conduct API testing using Postman to validate backend behavior, integrations, response accuracy, and data integrity.
-- Design test plans, scenarios, and test cases using TestRail.
-- Integrate automation suites with Jenkins and GitHub Actions CI/CD pipelines.
-- Leverage AI-powered testing tools, including LambdaTest, Autify, and Testomat.io, to support test creation and maintenance.
-- Validate payment gateways, subscriptions, KYC, wallet systems, in-app purchases, and push notifications.
-- Test IoT devices, including QR scanners, printers, tracking devices, and danger zone alerts.
-- Collaborate with developers and stakeholders during requirement analysis and Agile Scrum ceremonies.
-- Track and manage defects using Jira and Linear.
-- Prepare test reports, QA documentation, case studies, and project proposals.
-- Manage QA projects, communicate with clients, discuss requirements, and coordinate deliverables with cross-functional teams.
-- Conduct technical interviews and assessments for Manual QA candidates.
+- Executed Manual and Automation Testing for Web, Mobile, API, CRM, and IoT applications.
+- Developed automated UI tests using Selenium WebDriver, Playwright, Java, and Cucumber BDD.
+- Performed Functional, Regression, Smoke, Sanity, System, Usability, End-to-End, and UAT testing.
+- Conducted API testing using Postman to validate backend behavior, integrations, response accuracy, and data integrity.
+- Designed test plans, scenarios, and test cases using TestRail.
+- Integrated automation suites with Jenkins and GitHub Actions CI/CD pipelines.
+- Leveraged AI-powered testing tools, including LambdaTest, Autify, and Testomat.io, to support test creation and maintenance.
+- Validated payment gateways, subscriptions, KYC, wallet systems, in-app purchases, and push notifications.
+- Tested IoT devices, including QR scanners, printers, tracking devices, and danger zone alerts.
+- Collaborated with developers and stakeholders during requirement analysis and Agile Scrum ceremonies.
+- Tracked and managed defects using Jira and Linear.
+- Prepared test reports, QA documentation, case studies, and project proposals.
+- Managed QA projects, communicated with clients, discussed requirements, and coordinated deliverables with cross-functional teams.
+- Conducted technical interviews and assessments for Manual QA candidates.
 
 ---
 
@@ -303,7 +300,7 @@ Hospital Sterilization Management System
 
 Digital Asset & Gold Investment Platform
 
-Modules Tested
+### Modules Tested
 
 - Royal Wallet
 - Investment Plans
@@ -401,7 +398,7 @@ Location-Based Social Networking Platform
 
 ---
 
-## 🌟 Quick Jesus Remainder
+## 🌟 Quick Jesus Reminder
 
 Daily Motivational Quotes Application
 
@@ -497,8 +494,6 @@ Web-Based Event Management Platform
 - Food Delivery Service
 - Fitness Transformation Application
 - Invoice Automation System
-- Personal and Blog Websites
-- Business Websites
 - Electronic Medical Records (EMR) System
 - Pigia Daktari Kisumu Application
 - Design Pattern Recommendation System
@@ -523,6 +518,7 @@ Web-Based Event Management Platform
 - eCommerce
 
 ---
+
 # 📊 QA Tools & Technologies
 
 | Category | Tools |
@@ -532,14 +528,14 @@ Web-Based Event Management Platform
 | API Testing | Postman, Swagger, REST APIs |
 | Database | MySQL, SQLyog, SQL |
 | Performance | Apache JMeter |
-| CI/CD | Jenkins, GitHub Actions | 
+| CI/CD | Jenkins, GitHub Actions |
 | Test Management | TestRail, Testomat.io |
 | Bug Tracking | Jira, Linear, ClickUp, Huly, Trello, Notion |
 | Documentation | Test Plans, Test Scenarios, Test Reports, QA Case Studies |
 | Version Control | Git, GitHub |
 | AI Testing | LambdaTest, Autify, Testomat.io, AI Agents |
 | AI Tools | ChatGPT, Claude, Browser Use, Codex |
-| Development | Eclipse, Android Studio, Visual Studio, IntelliJ IDEA
+| Development | Eclipse, Android Studio, Visual Studio, IntelliJ IDEA |
 | Other Tools | Docker |
 | Design Tools | Adobe XD, Figma |
 
@@ -597,15 +593,15 @@ Additional Training & Certifications
 
 # 📫 Connect With Me
 
-💼 LinkedIn
+💼 LinkedIn  
 https://www.linkedin.com/in/rahinanawabali
 
-💻 GitHub
+💻 GitHub  
 https://github.com/rahinanawab
 
-💼 Portfolio
+🌐 Portfolio  
 https://portfolio-rahinanawabali.vercel.app
 
 ---
 
-⭐ ** Delivering reliable software through quality engineering, continuous testing, and automation.**
+⭐ **Delivering reliable software through quality engineering, continuous testing, and automation.**
